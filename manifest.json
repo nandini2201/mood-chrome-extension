@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Mood New Tab",
+  "version": "1.0",
+  "description": "A mood based aesthetic new tab page.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": ["storage"]
+}
